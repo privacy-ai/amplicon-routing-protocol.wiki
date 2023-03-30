@@ -1,4 +1,4 @@
-#Developer Document for Amplicon Protocol: A P2P Anonymous Routing Protocol for High-Security Solutions
+# Developer Document for Amplicon Protocol: A P2P Anonymous Routing Protocol for High-Security Solutions
 
 This document explains how the Skymel's Amplicon P2P routing protocol can be used to develop high-security solutions for enterprises in need of higher security. It provides an overview of the protocol's secure and anonymous routing capabilities, benefits of using this protocol, and key considerations for developers working on high-security solutions
 
