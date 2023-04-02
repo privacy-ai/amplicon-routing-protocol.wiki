@@ -21,6 +21,6 @@ Amplicon Protocol is a P2P routing protocol that provides faster and more anonym
 
 ## Using the Amplicon Protocol to Connect to Cloud Services:
 
-Amplicon Protocol enables secure and anonymous connections to cloud services, ensuring confidential data stays secure during storage and processing. It establishes secure communication channels between government agencies and cloud service providers, allowing uninterrupted communication even if some nodes fail or are compromised.
+Amplicon Protocol enables secure and anonymous connections to cloud services, ensuring confidential data stays secure during storage and processing. It establishes secure communication channels between agencies and cloud service providers, allowing uninterrupted communication even if some nodes fail or are compromised.
 
 
